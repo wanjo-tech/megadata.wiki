@@ -1,3 +1,4 @@
+```
 //@version=5
 indicator("Amount Integral Considering Non-Trading Time", shorttitle="AICT", overlay=true)
 
@@ -23,3 +24,4 @@ sumOverHours(hr) =>
     //sumVolume
     sumAmount
 plot(sumOverHours(72)/72, color=color.blue)
+```
